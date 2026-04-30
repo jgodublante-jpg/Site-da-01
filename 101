@@ -1,0 +1,13 @@
+📁 turma-101-site/
+├── index.html (home com seu design)
+├── sobre.html
+├── portfolio.html
+├── blog.html
+├── contato.html
+├── css/
+│   └── style.css (estilos compartilhados)
+├── js/
+│   └── script.js (navegação e interações)
+└── assets/
+    ├── images/
+    └── posts/
